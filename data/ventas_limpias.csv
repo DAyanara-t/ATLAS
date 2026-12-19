@@ -1,0 +1,3 @@
+sale_id,branch,date,sku,quantity,unit_price,total
+OK001,LIMA,2026-10-01,P001,2,20.00,40.00
+OK002,CUSCO,2026-10-02,P002,2,8.50,17.00
